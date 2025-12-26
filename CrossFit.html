@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrossFit | Фитнес клуб</title>
+    <link rel="stylesheet" href="CrossFit.css">
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">CrossFit</a>
+                
+            <button onclick="menu.hidden^=1">Menu</button>
+                <ul id="menu" hidden>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#what-is">Что такое CrossFit</a></li>
+                    <li><a href="#training">Наши тренировки</a></li>
+                    <li><a href="#pricing">Цены</a></li>
+                    <li><a href="#discounts">Скидки</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>CrossFit</h1>
+                <div class="quote">ПРИШЛО ВРЕМЯ ИЗМЕНИТЬ СЕБЯ</div>
+                <p>Московский клуб функционального тренинга для тех, кто готов бросить вызов своим пределам. Присоединяйся к сообществу сильных духом!</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="what-is" class="what-is">
+        <div class="container">
+            <div class="section-title">
+                <h2>Что такое CrossFit</h2>
+            </div>
+            <div class="what-is-content">
+                <div class="what-is-img">
+                    <img src="./CrossFit photo.jpeg" alt="CrossFit тренировка">
+                </div>
+                <div class="what-is-text">
+                    <h3>Функциональный тренинг для каждого</h3>
+                    <p>CrossFit — это высокоинтенсивная тренировочная методика, сочетающая элементы тяжелой атлетики, гимнастики, кардио и функциональных движений.</p>
+                    <p>Каждая тренировка (WOD - Workout Of the Day) уникальна и направлена на развитие всех физических качеств: силы, выносливости, скорости, гибкости, координации и баланса.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-dumbbell"></i>
+                            <h4>Сила и выносливость</h4>
+                            <p>Комплексное развитие всех физических качеств</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <h4>Командный дух</h4>
+                            <p>Поддержка сообщества и мотивация от тренеров</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heartbeat"></i>
+                            <h4>Здоровье</h4>
+                            <p>Улучшение физической формы и общего состояния</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-trophy"></i>
+                            <h4>Результаты</h4>
+                            <p>Измеримый прогресс от тренировки к тренировке</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="training" class="training">
+        <div class="container">
+            <div class="section-title">
+                <h2>Наши тренировки</h2>
+            </div>
+            
+            <div class="training-levels">
+                <div class="training-level beginner">
+                    <div class="level-badge">Новичок</div>
+                    <h3>Начальный уровень</h3>
+                    <p>Идеально для тех, кто только начинает свой путь в CrossFit. Освоение базовой техники и фундамента.</p>
+                    <ul class="level-features">
+                        <li>Основы техники движений</li>
+                        <li>Работа с собственным весом</li>
+                        <li>Индивидуальный подход</li>
+                        <li>Контроль нагрузки тренером</li>
+                    </ul>
+                    <div class="age-note">Доступно с 12 лет</div>
+                </div>
+                
+                <div class="training-level advanced">
+                    <div class="level-badge">Продвинутый</div>
+                    <h3>Средний уровень</h3>
+                    <p>Для тех, кто освоил основы и готов к более интенсивным нагрузкам и сложным элементам.</p>
+                    <ul class="level-features">
+                        <li>Работа с отягощениями</li>
+                        <li>Гимнастические элементы</li>
+                    </ul>
+                    <div class="age-note">Требуется базовая подготовка</div>
+                </div>
+                
+                <div class="training-level professional">
+                    <div class="level-badge">Профессионал</div>
+                    <h3>Продвинутый уровень</h3>
+                    <p>Для опытных атлетов, готовящихся к соревнованиям и стремящихся к максимальным результатам.</p>
+                    <ul class="level-features">
+                        <li>Максимальные веса</li>
+                        <li>Сложная гимнастика</li>
+                    </ul>
+                    <div class="age-note">Только для опытных атлетов</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Цены и абонементы</h2>
+            </div>
+            
+            <div class="pricing-container">
+                <div class="pricing-column">
+                    <h3>Абонементы</h3>
+                    <div class="price-item">
+                        <div class="price-info">
+                            <div class="price-name">4 тренировки</div>
+                            <div class="price-note">Срок действия: 1 месяц</div>
+                        </div>
+                        <div class="price-value">2 000 ₽</div>
+                    </div>
+                    
+                    <div class="price-item">
+                        <div class="price-info">
+                            <div class="price-name">8 тренировок</div>
+                            <div class="price-note">Срок действия: 1 месяц</div>
+                        </div>
+                        <div class="price-value">2 900 ₽</div>
+                    </div>
+                    
+                    <div class="price-item">
+                        <div class="price-info">
+                            <div class="price-name">12 тренировок</div>
+                            <div class="price-note">Срок действия: 1 месяц</div>
+                        </div>
+                        <div class="price-value">3 700 ₽</div>
+                    </div>
+                </div>
+                
+                <div class="pricing-column">
+                    <h3>Клубные карты</h3>
+                    <div class="price-item">
+                        <div class="price-info">
+                            <div class="price-name">1 месяц</div>
+                            <div class="price-note">Безлимитное посещение</div>
+                        </div>
+                        <div class="price-value">4 500 ₽</div>
+                    </div>
+                    
+                    <div class="price-item">
+                        <div class="price-info">
+                            <div class="price-name">3 месяца</div>
+                            <div class="price-note">Безлимитное посещение</div>
+                        </div>
+                        <div class="price-value">10 000 ₽</div>
+                    </div>
+                    
+                    <div class="price-item">
+                        <div class="price-info">
+                            <div class="price-name">6 месяцев</div>
+                            <div class="price-note">Безлимитное посещение</div>
+                        </div>
+                        <div class="price-value">16 000 ₽</div>
+                    </div>
+                    
+                    <div class="price-item">
+                        <div class="price-info">
+                            <div class="price-name">12 месяцев</div>
+                            <div class="price-note">Безлимитное посещение</div>
+                        </div>
+                        <div class="price-value">30 000 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="discounts" class="discounts">
+        <div class="container">
+            <div class="section-title">
+                <h2>Скидки и специальные предложения</h2>
+            </div>
+            
+            <div class="discount-cards">
+                <div class="discount-card">
+                    <div class="discount-percent">10%</div>
+                    <h3>Семейная скидка</h3>
+                    <p>Для членов одной семьи при одновременном приобретении абонементов</p>
+                </div>
+                
+                <div class="discount-card">
+                    <div class="discount-percent">10%</div>
+                    <h3>Студентам и школьникам</h3>
+                    <p>Скидка для студентов очного отделения и школьников при предъявлении документа</p>
+                </div>
+                
+                <div class="discount-card">
+                    <div class="discount-percent">10%</div>
+                    <h3>Особые категории</h3>
+                    <p>Ветеранам боевых действий, многодетным семьям, пенсионерам</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Контакты</h2>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Адрес</h4>
+                            <p>Респ. Дагестан, ул. Омарова, 22</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Телефон</h4>
+                            <p>+7 (922) 420 90 05</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@crossfit-pro.ru</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Время работы</h4>
+                            <p>Пн-Ср-Пт: 16:00 - 19:00, 21:00 - 23:00<br>Вт-Чт-Сб: 16:00 - 22:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-hashtag"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Социальные сети</h4>
+                            <p>Подписывайтесь на нас в социальных сетях</p>
+                            <div class="social-contact">
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-vk"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>   
+        </div>     
+    </section>  
+    
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="logo">CrossFit</a>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 CrossFit. Все права защищены. Групповые тренировки доступны с 12 лет.</p>
+                <p>Респ. Дагестан, ул. Омарова, 22 | +7 (922) 420 90 05</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
